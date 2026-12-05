@@ -48,7 +48,12 @@ Notes Generator :
 1) https://Wordtune.com - summarizes notes
 2) https://Copy.ai - generates text
 
+AI branding :
+1) https://labs.google.com/u/5/pomelli - good for AI branding
 
+free Website builder
+1) https://stitch.google.com - generates website with prompt
+2)
 =======================================
 
 ⭐️ Show Your Support!
